@@ -1,0 +1,1 @@
+The help pages are sorted by user type, for readers and editors. Help pages for moderators, system administrators and developers are now available in the respectives specific section.
